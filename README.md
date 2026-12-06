@@ -23,6 +23,17 @@ claimproofkit verify input.json
 
 For development and conformance testing, install the repository with its development extra as shown below.
 
+### 0.1.1 publication record
+
+The [PyPI release](https://pypi.org/project/claimproofkit/0.1.1/#files) was published on 2026-10-14 UTC by [GitHub Actions run 38501716429](https://github.com/Therealdk8890/ClaimProofKitPython/actions/runs/38501716429) from commit [`1153f3d`](https://github.com/Therealdk8890/ClaimProofKitPython/commit/1153f3d911ed083cd09bd4048c43f596cb168eb9). The Git tag [`v0.1.1`](https://github.com/Therealdk8890/ClaimProofKitPython/tree/v0.1.1) points to the preceding commit [`3c594d6`](https://github.com/Therealdk8890/ClaimProofKitPython/commit/3c594d6ff573f70a6ca5ec63f58e6098237186af), where `pyproject.toml` still declares `0.1.0`. The [comparison](https://github.com/Therealdk8890/ClaimProofKitPython/compare/3c594d6ff573f70a6ca5ec63f58e6098237186af...1153f3d911ed083cd09bd4048c43f596cb168eb9) shows only the version bump. Use the PyPI files to install 0.1.1 and the publishing commit to inspect its source; the tag alone does not reproduce the published package version.
+
+| PyPI artifact | SHA-256 | Publishing provenance |
+| --- | --- | --- |
+| `claimproofkit-0.1.1-py3-none-any.whl` | `26fc536e0964946a898d69fe1fb512113fc2bd73424d2acad03daf8d35b144aa` | [Wheel record](https://pypi.org/integrity/claimproofkit/0.1.1/claimproofkit-0.1.1-py3-none-any.whl/provenance) |
+| `claimproofkit-0.1.1.tar.gz` | `e1f5519b551092e630e13c16fb43a68bdaa538141aab1916916e5457cecbf58d` | [Source archive record](https://pypi.org/integrity/claimproofkit/0.1.1/claimproofkit-0.1.1.tar.gz/provenance) |
+
+This records publication provenance and artifact identity, not a reproducible build, runtime qualification, or independent validation.
+
 ## Install and test
 
 ```sh
