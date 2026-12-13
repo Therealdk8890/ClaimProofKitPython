@@ -14,19 +14,42 @@ The Apache-2.0 license applies to the code in this repository; it does not grant
 
 ## Install from PyPI
 
-The latest published Python package is `claimproofkit` **0.1.1**:
+Use Python 3.9+ and install the CLI in a fresh environment.
 
 ```sh
 python -m pip install --upgrade claimproofkit==0.1.1
+```
+
+Save this example as `input.json`.
+
+```json
+{
+  "document": "The court denied the request for an extension.",
+  "evidence": [{
+    "id": "order-1",
+    "source": "Scheduling Order",
+    "sourceType": "courtRecord",
+    "text": "The court denied the request for an extension."
+  }]
+}
+```
+
+```sh
 claimproofkit verify input.json
 ```
+
+The matching passage should pass (exit `0`). Change only the document to say
+`granted` instead of `denied` and run it again. Expect a blocked report
+(exit `2`). An unreadable input returns `65`.
 
 For development and conformance testing, install the repository with its development extra as shown below.
 
 ## Install and test
 
 ```sh
-pip install -e ".[dev]"
+git clone https://github.com/Therealdk8890/ClaimProofKitPython.git
+cd ClaimProofKitPython
+python -m pip install -e ".[dev]"
 pytest
 python conformance/run_conformance.py
 ```
