@@ -7,8 +7,8 @@ unsafe-expected cases must not pass vacuously."""
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Dict, List, Sequence, Tuple
+from dataclasses import dataclass
+from typing import Dict, List, Tuple
 
 from ._text import split_words, swift_lower
 from .extractor import ClaimExtractor

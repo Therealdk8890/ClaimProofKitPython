@@ -15,7 +15,7 @@ from __future__ import annotations
 import hashlib
 import json
 import uuid
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Dict, List, Optional, Sequence
 
 from .identity import (
@@ -24,7 +24,6 @@ from .identity import (
     evidence_content_fingerprint,
     policy_fingerprint,
     report_fingerprint,
-    swift_number,
 )
 from .models import ClaimVerdict, ProofReport, VerificationPolicy
 

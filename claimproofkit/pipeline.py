@@ -11,7 +11,7 @@ Python methods; substitute async implementations by overriding `verify_document`
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from enum import Enum
 from typing import List, Sequence, Tuple
 

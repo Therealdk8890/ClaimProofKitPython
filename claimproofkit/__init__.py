@@ -60,7 +60,7 @@ from .pipeline import (
 )
 from .verifier import ClaimVerifier
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "APPROVED_STATUSES",
@@ -71,13 +71,24 @@ __all__ = [
     "SPEC_VERSION",
     "VERIFIER_IDENTIFIER",
     "VERIFIER_VERSION",
+    "AtomicClaimExtracting",
     "Claim",
+    "ClaimEntailmentVerifying",
     "ClaimExtractor",
     "ClaimType",
     "ClaimVerdict",
     "ClaimVerifier",
+    "ConservativeProofPolicy",
+    "DefaultTrustReportGenerator",
+    "Disposition",
     "EvidenceMatch",
     "EvidencePassage",
+    "EvidenceRetrieving",
+    "LexicalEntailmentVerifier",
+    "PassthroughEvidenceRetriever",
+    "PipelineResult",
+    "ProofDecision",
+    "ProofPolicyEvaluating",
     "ProofReport",
     "ProvenanceEdge",
     "ProvenanceEventEnvelope",
@@ -85,6 +96,8 @@ __all__ = [
     "ProvenanceTrace",
     "SourceType",
     "SupportStatus",
+    "TrustReportGenerating",
+    "VerificationPipeline",
     "VerificationPolicy",
     "canonical_json",
     "evidence_content_fingerprint",

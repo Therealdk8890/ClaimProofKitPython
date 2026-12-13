@@ -91,6 +91,7 @@ jobs:
 
           expected_version = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
           assert version("claimproofkit") == expected_version
+          assert claimproofkit.__version__ == expected_version
           package_metadata = metadata("claimproofkit")
           license_value = package_metadata.get("License-Expression") or package_metadata.get("License")
           assert license_value == "Apache-2.0", f"unexpected license metadata: {license_value!r}"

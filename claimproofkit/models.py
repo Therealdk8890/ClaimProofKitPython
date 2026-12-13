@@ -9,7 +9,7 @@ rest of the identity surface lives in :mod:`claimproofkit.identity`.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from enum import Enum
 from typing import Optional, Tuple
 
